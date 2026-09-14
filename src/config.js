@@ -112,10 +112,6 @@ export const luaDeMel = {
     { id: 'carro', nome: 'Aluguel de carro para sair explorando', preco: 100, img: '/img/cota-carro.jpg' },
     { id: 'oculos', nome: 'Óculos de sol para esconder a ressaca pós festa de casamento', preco: 100, img: '/img/cota-oculos.jpg' },
     { id: 'glicose', nome: 'Cota para taxa da glicose: 2º round de open bar', preco: 100, img: '/img/cota-glicose.jpg' },
-    { id: 'gorjeta', nome: 'Cota da gorjeta generosa pro garçom', preco: 37.5 },
-    { id: 'ressaca', nome: 'Cota do café pra cortar a ressaca no dia seguinte', preco: 22.9 },
-    { id: 'buque', nome: 'Cota pra noiva jogar o buquê bem na sua direção', preco: 63.4 },
-    { id: 'salto', nome: 'Cota do curativo pro salto que vai doer no fim da festa', preco: 18.75 },
   ],
   // Dados do PIX para onde o valor cai
   pix: {
