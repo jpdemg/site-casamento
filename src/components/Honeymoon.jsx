@@ -41,7 +41,8 @@ export default function Honeymoon({ cart, add, remove, addFree, onOpenCart }) {
           {luaDeMel.cotas.map((c, i) => {
             const qty = cart[c.id]?.qty ?? 0
             return (
-              <Reveal key={c.id} delay={Math.min(i, 5) * 60} className={`gift ${qty ? 'is-picked' : ''}`}>
+              <Reveal key={c.id} delay={Math.min(i, 5) * 60} className="gift-cell">
+              <div className={`gift ${qty ? 'is-picked' : ''}`}>
                 {c.img && <Photo src={c.img} alt={c.nome} label={`Imagem: ${c.img}`} />}
                 <div className="gift-body">
                   <p className="gift-name">{c.nome}</p>
@@ -76,6 +77,7 @@ export default function Honeymoon({ cart, add, remove, addFree, onOpenCart }) {
                     )}
                   </div>
                 </div>
+              </div>
               </Reveal>
             )
           })}

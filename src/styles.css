@@ -842,6 +842,14 @@ section {
   margin-top: 52px;
 }
 
+.gift-cell {
+  display: flex;
+}
+
+.gift-cell > .gift {
+  flex: 1;
+}
+
 .gift {
   background: var(--card);
   border: 1px solid var(--line-soft);
