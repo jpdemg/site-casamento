@@ -72,9 +72,9 @@ export const dressCode = {
     'Escolha a produção que fizer você se sentir bem, venha confortável e aproveite cada momento com a gente.',
   ],
   paletaNota:
-    'Nossa paleta foi escolhida com carinho em tons de verde oliva, terracota e branco. Pedimos que esses tons (e cores muito próximas a eles) fiquem reservados para a identidade visual do nosso grande dia.',
+    'Nossa paleta foi escolhida com carinho em tons de verde oliva, terracota, marrom, dourado e branco. Pedimos que esses tons (e cores muito próximas a eles) fiquem reservados para a identidade visual do nosso grande dia.',
   // Link de um board do Pinterest com referências (opcional — deixe '' para esconder o botão)
-  pinterest: 'https://br.pinterest.com/', // TROCAR
+  pinterest: '', // removido a pedido (botão Inspire-se escondido)
   // Fotos de referência do dress code (coloque em public/img/ e aponte aqui)
   fotos: [
     { src: '/img/dresscode-1.png', alt: 'Referência de traje: tons terrosos e amarelo' },
@@ -102,14 +102,14 @@ export const luaDeMel = {
     { id: 'jantar', nome: 'Jantar romântico', preco: 400, img: '/img/cota-jantar.jpg' },
     { id: 'misterioso', nome: 'Passeio misterioso', preco: 450, img: '/img/cota-misterioso.jpg' },
     { id: 'aereo', nome: 'Ajuda no aéreo', preco: 900, img: '/img/cota-aereo.jpg' },
-    { id: 'drink', nome: 'Experiência de drink aos noivos', preco: 150, img: '/img/cota-drink.jpg' },
+    { id: 'drink', nome: 'Experiência de drink aos noivos', preco: 250, img: '/img/cota-drink.jpg' },
     { id: 'transplante', nome: 'Cota do transplante capilar do noivo', preco: 150, img: '/img/cota-transplante.jpg' },
     { id: 'naodizer', nome: 'Só pra não dizer que não dei nada', preco: 200, img: '/img/cota-naodizer.jpg' },
     { id: 'ajudanoiva', nome: 'Cota para ajudar a noiva pagar o casamento', preco: 100, img: '/img/cota-ajudanoiva.jpg' },
-    { id: 'barco', nome: 'Passeio de barco', preco: 200, img: '/img/cota-barco.jpg' },
+    { id: 'barco', nome: 'Passeio de barco', preco: 250, img: '/img/cota-barco.jpg' },
     { id: 'brinde', nome: 'Brinde pela primeira viagem como marido e mulher', preco: 150, img: '/img/cota-brinde.jpg' },
-    { id: 'mimo', nome: 'Um mimo para deixar a lua de mel ainda mais especial', preco: 85, img: '/img/cota-mimo.jpg' },
-    { id: 'carro', nome: 'Aluguel de carro para sair explorando', preco: 100, img: '/img/cota-carro.jpg' },
+    { id: 'mimo', nome: 'Um mimo para deixar a lua de mel ainda mais especial', preco: 250, img: '/img/cota-mimo.jpg' },
+    { id: 'carro', nome: 'Aluguel de carro para sair explorando', preco: 300, img: '/img/cota-carro.jpg' },
     { id: 'oculos', nome: 'Óculos de sol para esconder a ressaca pós festa de casamento', preco: 100, img: '/img/cota-oculos.jpg' },
     { id: 'glicose', nome: 'Cota para taxa da glicose: 2º round de open bar', preco: 100, img: '/img/cota-glicose.jpg' },
   ],
